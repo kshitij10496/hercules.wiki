@@ -14,7 +14,7 @@ go get -u github.com/kshitij10496/hercules
 
 ## Setup Local Database
 
-- Make sure you have `postgresql` instaled in order to use the cli comands `createdb` and  `pg_restore`
+- Make sure you have `postgresql` installed in order to use the cli comands `createdb` and  `pg_restore`
 
 - We can run postgresql locally but lets use a docker version instead:
     (We're creating a container with the latest version of postgres, exposing the default port `5432`, with the default user `postgres` and password `postgres`)
